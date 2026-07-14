@@ -1,0 +1,30 @@
+"""
+Understand: 
+Input: string element 
+Output: return how many times endagered species appears in string 
+
+
+Plan:
+1. put string into a set 
+2. loop through the characters in observed_species1 
+3. if that character is apart of endagered species, increment by one 
+
+"""
+
+def count_endangered_species(endagered_species, observed_species):
+
+    endagered_set = set(endagered_species)
+    count = 0 
+    for char in observed_species:
+        if char in endagered_set:
+            count += 1 
+    return count 
+
+endangered_species1 = "aA"
+observed_species1 = "aAAbbbb"
+
+endangered_species2 = "z"
+observed_species2 = "ZZ"
+
+print(count_endangered_species(endangered_species1, observed_species1)) 
+print(count_endangered_species(endangered_species2, observed_species2))
